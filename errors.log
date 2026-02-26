@@ -1,0 +1,12 @@
+[2026-02-23T22:51:08.0474718] INVALID LINE: "somebook:Rahaf::5" - MalformedBookEntryException: ISBN must be  13 digits
+[2026-02-23T22:52:24.6857277] INVALID LINE: "somebook:Rahaf:213456789absd:5" - MalformedBookEntryException: ISBN must be  13 digits
+[2026-02-23T22:53:36.5143751] INVALID LINE: "thebook:rahaf:123456:4" - MalformedBookEntryException: ISBN must be  13 digits
+[2026-02-23T22:56:51.7232694] INVALID LINE: "the::1234512345646:4" - MalformedBookEntryException: Author is empty
+[2026-02-26T22:43:19.9071258] INVALID LINE: "The Stranger:Elbert Camus:1234567891234:4Book of Louj:Osamah Almuslim:0987654321098:3" - MalformedBookEntryException: Line must have 4 fields (Title:Author:ISBN:Copies)
+[2026-02-26T22:48:38.2642443] INVALID LINE: "The Stranger:Elbert Camus:1234567891234:4Book of Louj:Osamah Almuslim:0987654321098:3" - MalformedBookEntryException: Line must have 4 fields (Title:Author:ISBN:Copies)
+[2026-02-26T22:49:44.7214499] INVALID LINE: "The Stranger:Elbert Camus:1234567891234:4Book of Louj:Osamah Almuslim:0987654321098:3" - MalformedBookEntryException: Line must have 4 fields (Title:Author:ISBN:Copies)
+[2026-02-26T22:50:34.7049909] INVALID LINE: "The Stranger:Elbert Camus:1234567891234:4Book of Louj:Osamah Almuslim:0987654321098:3" - MalformedBookEntryException: Line must have 4 fields (Title:Author:ISBN:Copies)
+[2026-02-26T22:57:42.0668073] INVALID LINE: "The Stranger:Elbert Camus:1234567891234:4Book of Louj:Osamah Almuslim:0987654321098:3" - MalformedBookEntryException: Line must have 4 fields (Title:Author:ISBN:Copies)
+[2026-02-26T23:03:56.369414] INVALID LINE: "UNEXPECTED" - InvalidOperationException: Usage: java LibraryBookTracker <catalogFile.txt> <operationArgument>
+[2026-02-26T23:13:43.8140803] INVALID LINE: "UNEXPECTED" - InvalidOperationException: Usage: java LibraryBookTracker <catalogFile.txt> <operationArgument>
+[2026-02-26T23:22:04.9413217] INVALID LINE: "UNEXPECTED" - InvalidOperationException: Usage: java LibraryBookTracker <catalogFile.txt> <operationArgument>
